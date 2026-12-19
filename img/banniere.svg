@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-labelledby="t"><title id="t">KVES Services &amp; Tech</title><style>
+.l{fill:none;stroke:#18B169;stroke-width:7;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;animation:d 2s ease-in-out both}
+.a{fill:#18B169;opacity:.16;animation:o 1s 1.4s both}text{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#fff}
+.t1{font-size:50px;font-weight:800;animation:m .7s .3s both}.t2{font-size:25px;fill:#C9DDEC;animation:m .7s .7s both}
+.p{animation:m .6s both}.p rect{fill:#0B5F98}.p text{font-size:20px;font-weight:600}.p1{animation-delay:1.1s}.p2{animation-delay:1.3s}.p3{animation-delay:1.5s}
+.pt{fill:#fff;stroke:#18B169;stroke-width:6;animation:o .4s 1.9s both}
+@keyframes d{from{stroke-dashoffset:100}to{stroke-dashoffset:0}}@keyframes m{from{opacity:0;transform:translateY(16px)}}@keyframes o{from{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><rect width="1000" height="260" rx="22" fill="#054571"/><path class="a" d="M620 260V200L700 168 770 188 850 108 905 130 962 54V260Z"/><path class="l" pathLength="100" d="M620 200L700 168 770 188 850 108 905 130 962 54"/><circle class="pt" cx="962" cy="54" r="9"/>
+<text class="t1" x="46" y="92">KVES Services &amp; Tech</text><text class="t2" x="46" y="136">Simple · Hors ligne · Privé</text>
+<g class="p p1"><rect x="46" y="176" width="150" height="44" rx="22"/><text x="121" y="205" text-anchor="middle">Auto Manag</text></g><g class="p p2"><rect x="210" y="176" width="150" height="44" rx="22"/><text x="285" y="205" text-anchor="middle">Coach-Mass</text></g><g class="p p3"><rect x="374" y="176" width="150" height="44" rx="22"/><text x="449" y="205" text-anchor="middle">BadgeQuest</text></g></svg>

@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="img/banniere.svg" alt="KVES Services &amp; Tech : des applications simples, hors ligne et privées" width="100%">
+
 # Bonjour, ici E.S. Vondo 👋
 ### KVES Services & Tech
 
@@ -35,7 +37,7 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
       <h3>💼 Auto Manag KVES</h3>
       <p>Pour les <b>auto-entrepreneurs marocains</b> : factures PDF, encaissements, déclarations et simulateur d'impôt, le tout chiffré.</p>
       <p>
-        <a href="https://darkangeldaoud.github.io/Auto-Manag-KVES/"><b>▶ Ouvrir l'appli</b></a>
+        <a href="https://auto-manag-kves.github.io/Auto-Manag-KVES/"><b>▶ Ouvrir l'appli</b></a>
         &nbsp;·&nbsp;
         <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/">Découvrir la vitrine</a>
       </p>
@@ -44,7 +46,7 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
       <h3>💪 Coach-Mass KVES</h3>
       <p>Pour <b>prendre du muscle et du poids à la maison</b>, sans salle : séances guidées à la voix, repas et suivi des progrès.</p>
       <p>
-        <a href="https://darkangeldaoud.github.io/Coach-Mass-KVES/"><b>▶ Ouvrir l'appli</b></a>
+        <a href="https://coach-mass-kves.github.io/Coach-Mass-KVES/"><b>▶ Ouvrir l'appli</b></a>
         &nbsp;·&nbsp;
         <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/">Découvrir la vitrine</a>
       </p>
@@ -87,12 +89,12 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
 
 **💼 ‏Auto Manag KVES**<br>
 للمقاولين الذاتيين في المغرب: فواتير PDF، المداخيل، التصريحات ومحاكي الضريبة، وكل ذلك مُشفَّر.<br>
-<a href="https://darkangeldaoud.github.io/Auto-Manag-KVES/"><b>◀ افتح التطبيق</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/">اكتشف صفحة التعريف</a>
+<a href="https://auto-manag-kves.github.io/Auto-Manag-KVES/"><b>◀ افتح التطبيق</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/">اكتشف صفحة التعريف</a>
 
 
 **💪 ‏Coach-Mass KVES**<br>
 لاكتساب العضلات والوزن في المنزل دون قاعة رياضة: حصص موجّهة بالصوت، وجبات ومتابعة للتقدّم.<br>
-<a href="https://darkangeldaoud.github.io/Coach-Mass-KVES/"><b>◀ افتح التطبيق</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/">اكتشف صفحة التعريف</a>
+<a href="https://coach-mass-kves.github.io/Coach-Mass-KVES/"><b>◀ افتح التطبيق</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/">اكتشف صفحة التعريف</a>
 
 **🏆 BadgeQuest Offline**<br>
 لتخطيط وتتبع مساهماتك على GitHub وتوقيتها دون إنترنت (PWA): مهام، نقاط خبرة، مستويات وسلسلة أيام.<br>
