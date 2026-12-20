@@ -34,6 +34,7 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/img/apercu.jpg" alt="Aperçu d'Auto Manag KVES" width="100%"></a>
       <h3>💼 Auto Manag KVES</h3>
       <p>Pour les <b>auto-entrepreneurs marocains</b> : factures PDF, encaissements, déclarations et simulateur d'impôt, le tout chiffré.</p>
       <p>
@@ -43,6 +44,7 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
       </p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/img/apercu.jpg" alt="Aperçu de Coach-Mass KVES" width="100%"></a>
       <h3>💪 Coach-Mass KVES</h3>
       <p>Pour <b>prendre du muscle et du poids à la maison</b>, sans salle : séances guidées à la voix, repas et suivi des progrès.</p>
       <p>
@@ -53,7 +55,10 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
+      <a href="https://darkangeldaoud.github.io/badgequest-offline/"><img src="https://darkangeldaoud.github.io/badgequest-offline/docs/apercu.jpg" alt="Aperçu de BadgeQuest Offline" width="100%"></a>
+    </td>
+    <td width="50%" valign="top">
       <h3>🏆 BadgeQuest Offline</h3>
       <p>Pour <b>planifier, chronométrer et suivre ses contributions GitHub</b> hors ligne (PWA) : quêtes, XP, niveaux et série de jours.</p>
       <p>
@@ -87,15 +92,18 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
 
 ### 📱 تطبيقاتي
 
+<a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/img/apercu.jpg" alt="معاينة Auto Manag KVES" width="360"></a><br>
 **💼 ‏Auto Manag KVES**<br>
 للمقاولين الذاتيين في المغرب: فواتير PDF، المداخيل، التصريحات ومحاكي الضريبة، وكل ذلك مُشفَّر.<br>
 <a href="https://auto-manag-kves.github.io/Auto-Manag-KVES/"><b>◀ افتح التطبيق</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Auto-Manag-Vitrine/">اكتشف صفحة التعريف</a>
 
 
+<a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/"><img src="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/img/apercu.jpg" alt="معاينة Coach-Mass KVES" width="360"></a><br>
 **💪 ‏Coach-Mass KVES**<br>
 لاكتساب العضلات والوزن في المنزل دون قاعة رياضة: حصص موجّهة بالصوت، وجبات ومتابعة للتقدّم.<br>
 <a href="https://coach-mass-kves.github.io/Coach-Mass-KVES/"><b>◀ افتح التطبيق</b></a> · <a href="https://darkangeldaoud.github.io/KVES-Coach-Mass-Vitrine/">اكتشف صفحة التعريف</a>
 
+<a href="https://darkangeldaoud.github.io/badgequest-offline/"><img src="https://darkangeldaoud.github.io/badgequest-offline/docs/apercu.jpg" alt="معاينة BadgeQuest Offline" width="360"></a><br>
 **🏆 BadgeQuest Offline**<br>
 لتخطيط وتتبع مساهماتك على GitHub وتوقيتها دون إنترنت (PWA): مهام، نقاط خبرة، مستويات وسلسلة أيام.<br>
 <a href="https://darkangeldaoud.github.io/badgequest-offline/"><b>◀ افتح التطبيق</b></a> · <a href="https://github.com/DarkAngelDaoud/badgequest-offline">عرض المستودع</a>
