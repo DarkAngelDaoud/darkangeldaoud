@@ -2,8 +2,8 @@
 
 <img src="img/banniere.svg" alt="KVES Services &amp; Tech : des applications simples, hors ligne et privées" width="100%">
 
-# Bonjour, ici E.S. Vondo 👋
-### KVES Services & Tech
+# Ernest Stéphane Vondo
+### Créateur de KVES Services & Tech
 
 **Des applications web simples, hors ligne et respectueuses de la vie privée, pensées d'abord pour le Maroc.**
 Pas de compte · pas de publicité · pas de suivi : vos données restent sur votre téléphone.
