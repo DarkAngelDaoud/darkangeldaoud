@@ -10,7 +10,7 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
 
 ![Hors ligne](https://img.shields.io/badge/Hors%20ligne-PWA-00E5FF?style=for-the-badge&labelColor=0D0D1A)
 ![Chiffrement](https://img.shields.io/badge/Chiffrement-AES--256-FF2E97?style=for-the-badge&labelColor=0D0D1A)
-![Langues](https://img.shields.io/badge/Langues-FR%20%C2%B7%20EN%20%C2%B7%20AR%20%C2%B7%20Darija-B388FF?style=for-the-badge&labelColor=0D0D1A)
+![Langues](https://img.shields.io/badge/Langues-FR%20%C2%B7%20EN%20%C2%B7%20AR-B388FF?style=for-the-badge&labelColor=0D0D1A)
 ![Maroc](https://img.shields.io/badge/Fait%20pour-le%20Maroc-39FF14?style=for-the-badge&labelColor=0D0D1A)
 
 **Essayez mes applis en un clic :**
@@ -75,9 +75,9 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
 | Principe | En pratique |
 |---|---|
 | 📴 **Hors ligne d'abord** | Applications installables (PWA) qui fonctionnent même en mode avion. |
-| 🔐 **Sécurité** | Chiffrement AES-256, signature numérique des versions, analyse CodeQL et Dependabot sur chaque dépôt. |
+| 🔐 **Sécurité** | Chiffrement AES-256, signature numérique des versions, analyse CodeQL et Dependabot sur les dépôts applicatifs et vitrines KVES. |
 | 🕶️ **Vie privée** | Aucun compte, aucune publicité, aucun traceur. |
-| 🌍 **Quatre langues** | Français, English, العربية, darija. |
+| 🌍 **Trois langues** | Français, English, العربية. |
 
 ---
 
@@ -111,9 +111,9 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
 ### ⚙️ طريقتي في العمل
 
 - 📴 **دون إنترنت أولًا:** تطبيقات قابلة للتثبيت (PWA) تعمل حتى في وضع الطيران.
-- 🔐 **الأمان:** تشفير AES-256، توقيع رقمي لكل إصدار، وفحص CodeQL وDependabot لكل مستودع.
+- 🔐 **الأمان:** تشفير AES-256، توقيع رقمي لكل إصدار، وفحص CodeQL وDependabot في مستودعات التطبيقات وصفحات التعريف الخاصة بـ KVES.
 - 🕶️ **الخصوصية:** لا حساب، لا إعلانات، لا أدوات تتبّع.
-- 🌍 **أربع لغات:** الفرنسية، الإنجليزية، العربية والدارجة.
+- 🌍 **ثلاث لغات:** الفرنسية، الإنجليزية والعربية.
 
 </div>
 
