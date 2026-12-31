@@ -6,7 +6,7 @@
 ### Créateur de KVES Services & Tech
 
 **Des applications web simples, hors ligne et respectueuses de la vie privée, pensées d'abord pour le Maroc.**
-Pas de compte · pas de publicité · pas de suivi : vos données restent sur votre téléphone.
+Pas de compte · pas de publicité · pas de suivi dans les applications (les vitrines comptent les visites anonymement, sans cookie) : vos données restent sur votre téléphone.
 
 ![Hors ligne](https://img.shields.io/badge/Hors%20ligne-PWA-00E5FF?style=for-the-badge&labelColor=0D0D1A)
 ![Chiffrement](https://img.shields.io/badge/Chiffrement-AES--256-FF2E97?style=for-the-badge&labelColor=0D0D1A)
@@ -75,9 +75,9 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
 | Principe | En pratique |
 |---|---|
 | 📴 **Hors ligne d'abord** | Applications installables (PWA) qui fonctionnent même en mode avion. |
-| 🔐 **Sécurité** | Chiffrement AES-256, signature numérique des versions, analyse CodeQL et Dependabot sur les dépôts applicatifs et vitrines KVES. |
-| 🕶️ **Vie privée** | Aucun compte, aucune publicité, aucun traceur. |
-| 🌍 **Trois langues** | Français, English, العربية. |
+| 🔐 **Sécurité** | Chiffrement AES-256 et signature numérique des versions pour Auto Manag et Coach-Mass ; analyse CodeQL et Dependabot sur les dépôts applicatifs et vitrines KVES. |
+| 🕶️ **Vie privée** | Aucun compte, aucune publicité ; aucun traceur dans les applications (les vitrines comptent les visites anonymement, sans cookie). |
+| 🌍 **Trois langues** | Français, English, العربية (Auto Manag et Coach-Mass ; Français et English pour BadgeQuest Offline). |
 
 ---
 
@@ -88,7 +88,7 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
 ### مرحبًا، أنا E.S. Vondo 👋 — ‏KVES Services & Tech
 
 **تطبيقات ويب بسيطة، تعمل دون إنترنت وتحترم خصوصيتك، صُمّمت أولًا للمغرب.**<br>
-لا حساب · لا إعلانات · لا تتبّع: بياناتك تبقى على هاتفك.
+لا حساب · لا إعلانات · لا تتبّع في التطبيقات (تحسب صفحات التعريف الزيارات بشكل مجهول ودون ملفات تعريف الارتباط): بياناتك تبقى على هاتفك.
 
 ### 📱 تطبيقاتي
 
@@ -111,9 +111,9 @@ Pas de compte · pas de publicité · pas de suivi : vos données restent sur vo
 ### ⚙️ طريقتي في العمل
 
 - 📴 **دون إنترنت أولًا:** تطبيقات قابلة للتثبيت (PWA) تعمل حتى في وضع الطيران.
-- 🔐 **الأمان:** تشفير AES-256، توقيع رقمي لكل إصدار، وفحص CodeQL وDependabot في مستودعات التطبيقات وصفحات التعريف الخاصة بـ KVES.
-- 🕶️ **الخصوصية:** لا حساب، لا إعلانات، لا أدوات تتبّع.
-- 🌍 **ثلاث لغات:** الفرنسية، الإنجليزية والعربية.
+- 🔐 **الأمان:** تشفير AES-256 وتوقيع رقمي لكل إصدار في Auto Manag وCoach-Mass، وفحص CodeQL وDependabot في مستودعات التطبيقات وصفحات التعريف الخاصة بـ KVES.
+- 🕶️ **الخصوصية:** لا حساب، لا إعلانات؛ لا أدوات تتبّع في التطبيقات (تحسب صفحات التعريف الزيارات بشكل مجهول ودون ملفات تعريف الارتباط).
+- 🌍 **ثلاث لغات:** الفرنسية، الإنجليزية والعربية (Auto Manag وCoach-Mass؛ الفرنسية والإنجليزية في BadgeQuest Offline).
 
 </div>
 
